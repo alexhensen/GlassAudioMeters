@@ -63,7 +63,7 @@ A meter never moves on nothing: **QUIET**, **APP NOT RUNNING**, **MUTED**, **DEV
 ## Make it yours
 
 - **Tap** a key to reset it (peak hold, CLIP, integrated loudness, the key finder); **hold** it to switch meter.
-- **Stream Deck +**: every meter on a dial. Turn to step its own setting (hold time, reference, bars, speed, span, view, reading, notation), press to reset.
+- **Stream Deck +**: every meter has its own dial. Turn to step its own setting (hold time, scale, bars, speed, span, view, reading, notation, tempo range, A4…), press to reset. Or use the **Meters** dial and turn through all seventeen.
 - **Wide meters**: join a spectrum, spectrogram, waveform, scope or loudness history across **two to eight keys** or **two to four dials**.
 - **Colours**: Glass, Ice, Green, Amber, Mono, a colour taken from your desktop picture, or your own two. Alert red never changes.
 - **Background**: your desktop picture, blurred and spread across the whole deck, or the built-in Aurora, Graphite or Black.
