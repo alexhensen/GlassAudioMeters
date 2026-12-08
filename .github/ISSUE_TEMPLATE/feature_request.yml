@@ -1,0 +1,17 @@
+name: Feature request
+description: An idea for a meter, a setting or a look.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Describe what you want to see on your Stream Deck and why it helps you.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example
+      description: A sketch, screenshot or another meter that does it well (no personal information, please).
